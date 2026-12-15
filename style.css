@@ -1,0 +1,76 @@
+body {
+    background-image: url("./img/galaxy-background.jpg");
+    background-size: cover;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    color: rgb(0, 255, 115);
+    margin-top: 20px;
+
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+     gap: 20px;
+
+}
+
+.menu {
+    gap: 20px;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.desc {
+    max-width: 300px;
+}
+
+.specs span {
+    font-weight: bold;
+    color: rgb(from color rgb);
+    letter-spacing:
+    1.5 px;
+    font-size : 20px;
+}
+
+.speac div {
+    display: flex 
+    flex-direction-column;
+    gap: 8px;
+}
+@media screen and (max-width:400px){
+    .main{
+        flex-direction: column-reverse;
+    }
+    .menu{
+        flex-direction: column;
+        gap: 5px;
+        align-items: flex-end;
+    }
+}
